@@ -1,5 +1,5 @@
 /* =========================================================
-   A Little Garden for You — styles
+   Flowers for You — styles
    ========================================================= */
 
 :root {
@@ -502,7 +502,7 @@ button { font: inherit; color: inherit; }
   position: relative;
   max-width: 820px;
   margin: 0 auto;
-  padding: clamp(4rem, 12vh, 7.5rem) 1.5rem clamp(3rem, 8vh, 5rem);
+  padding: clamp(4rem, 12vh, 7.5rem) 1.5rem calc(clamp(4rem, 12vh, 7rem) + env(safe-area-inset-bottom));
   text-align: center;
 }
 
@@ -641,19 +641,6 @@ button { font: inherit; color: inherit; }
 .letter__seal svg { width: 28px; height: 28px; }
 .letter__seal path { fill: none; stroke: #f3dca6; stroke-width: 1.6; stroke-linejoin: round; }
 
-.message .letter__kicker {
-  max-width: none;
-  margin: 0 0 1.4rem;
-  font-weight: 400;
-  line-height: 1.6;
-  font-family: var(--sans);
-  font-size: .64rem;
-  letter-spacing: .36em;
-  padding-left: .36em;
-  text-transform: uppercase;
-  color: var(--gold-deep);
-}
-
 .message .letter__text {
   max-width: none;
   margin: 0;
@@ -672,32 +659,6 @@ button { font: inherit; color: inherit; }
   animation-delay: calc(1.6s + var(--i) * .9s);
 }
 .line + .line { margin-left: .25em; }
-
-.message .letter__sign {
-  display: block;
-  max-width: none;
-  margin: 1.6rem 0 0;
-  font-family: var(--script);
-  font-size: clamp(2rem, 5vw, 2.6rem);
-  line-height: 1;
-  color: #9b1a36;
-}
-
-/* ---------- Footer ---------- */
-
-.footer {
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  gap: .9rem;
-  padding: 2rem 1rem calc(2.5rem + env(safe-area-inset-bottom));
-  font-family: var(--sans);
-  font-size: .62rem;
-  letter-spacing: .32em;
-  text-transform: uppercase;
-  color: rgba(243, 220, 166, .5);
-}
-.footer svg { width: 10px; height: 10px; fill: var(--gold); opacity: .7; }
 
 /* ---------- Music toggle ---------- */
 

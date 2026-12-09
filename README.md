@@ -1,4 +1,4 @@
-# A Little Garden for You
+# Flowers for You
 
 A little digital bouquet: animated roses, falling petals, a message and a hidden letter.
 
